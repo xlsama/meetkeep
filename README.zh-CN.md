@@ -34,7 +34,7 @@
 * 👥 **认得是谁在说** — 分开每一位说话人；录入一次声纹，之后会议里名字会跟过来。
 * 🎛️ 三种录音来源：仅麦克风 / 麦克风 + 单个应用 / 麦克风 + 系统音频。也支持导入音视频。
 * 🔍 跨会议全文搜索。导出 Markdown、TXT 或混合 m4a。
-* 🔌 可选 MCP Server，让 Claude Code、Codex 只读会议文本（默认关闭，纯文本）。
+* 🔌 自带 `meetkeep` 命令行和 Skill，一键装给 Claude Code、Codex，让它们直接查你的会议（只读，纯文本）。
 * 🍎 需要 macOS 15+ 与 Apple Silicon。
 
 ## 适配
@@ -52,7 +52,7 @@ Zoom · Microsoft Teams · Google Meet · Slack Huddles · 腾讯会议 · 飞�
 3. 下载语音模型（HuggingFace 或镜像）
 4. 你自己配置的 AI 服务 — 仅文本，且需你确认后才会发送
 
-没有云端转写，没有 bot 进会，没有遥测。
+没有云端转写，没有 bot 进会。
 
 ## 下载
 

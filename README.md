@@ -34,7 +34,7 @@
 * 👥 **Knows who is who** — Separates speakers; enroll a voice once and names carry across meetings.
 * 🎛️ Three recording sources: mic / mic + one app / mic + system audio. Import audio and video too.
 * 🔍 Full-text search across every meeting. Export to Markdown, TXT, or mixed m4a.
-* 🔌 Optional MCP server so Claude Code and Codex can read your meetings (read-only, text-only, off by default).
+* 🔌 Ships a `meetkeep` command line tool and a skill, one click to install for Claude Code and Codex, so they can look up your meetings (read-only, text-only).
 * 🍎 Requires macOS 15+ and Apple Silicon.
 
 ## Works with
@@ -52,7 +52,7 @@ Transcription and speaker ID run on-device. Audio is never uploaded. Aside from 
 3. Downloading speech models (HuggingFace or a mirror)
 4. The AI provider *you* configure — text only, after you approve
 
-No cloud transcription. No bot joins your call. No telemetry.
+No cloud transcription. No bot joins your call.
 
 ## Download
 
