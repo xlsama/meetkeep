@@ -42,9 +42,9 @@
 <table>
   <tr>
     <td align="center" width="128"><img src="screenshots/platforms/zoom.svg" width="28" height="28" alt="Zoom"/><br/><sub>Zoom</sub></td>
-    <td align="center" width="128"><img src="screenshots/platforms/teams.svg" width="28" height="28" alt="Microsoft Teams"/><br/><sub>Microsoft Teams</sub></td>
-    <td align="center" width="128"><img src="screenshots/platforms/meet.svg" width="28" height="28" alt="Google Meet"/><br/><sub>Google Meet</sub></td>
-    <td align="center" width="128"><img src="screenshots/platforms/slack.svg" width="28" height="28" alt="Slack Huddles"/><br/><sub>Slack Huddles</sub></td>
+    <td align="center" width="128"><img src="screenshots/platforms/teams.svg" width="28" height="28" alt="Microsoft Teams"/><br/><sub>Microsoft&nbsp;Teams</sub></td>
+    <td align="center" width="128"><img src="screenshots/platforms/meet.svg" width="28" height="28" alt="Google Meet"/><br/><sub>Google&nbsp;Meet</sub></td>
+    <td align="center" width="128"><img src="screenshots/platforms/slack.svg" width="28" height="28" alt="Slack Huddles"/><br/><sub>Slack&nbsp;Huddles</sub></td>
     <td align="center" width="128"><img src="screenshots/platforms/tencent.svg" width="28" height="28" alt="腾讯会议"/><br/><sub>腾讯会议</sub></td>
     <td align="center" width="128"><img src="screenshots/platforms/feishu.svg" width="28" height="28" alt="飞书"/><br/><sub>飞书</sub></td>
     <td align="center" width="128"><img src="screenshots/platforms/dingtalk.svg" width="28" height="28" alt="钉钉"/><br/><sub>钉钉</sub></td>
