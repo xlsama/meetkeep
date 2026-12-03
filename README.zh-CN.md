@@ -41,13 +41,13 @@
 
 <table>
   <tr>
-    <td align="center" width="128"><img src="screenshots/platforms/zoom.svg" width="28" height="28" alt="Zoom"/><br/><sub>Zoom</sub></td>
-    <td align="center" width="128"><img src="screenshots/platforms/teams.svg" width="28" height="28" alt="Microsoft Teams"/><br/><sub>Microsoft&nbsp;Teams</sub></td>
-    <td align="center" width="128"><img src="screenshots/platforms/meet.svg" width="28" height="28" alt="Google Meet"/><br/><sub>Google&nbsp;Meet</sub></td>
-    <td align="center" width="128"><img src="screenshots/platforms/slack.svg" width="28" height="28" alt="Slack Huddles"/><br/><sub>Slack&nbsp;Huddles</sub></td>
-    <td align="center" width="128"><img src="screenshots/platforms/tencent.svg" width="28" height="28" alt="腾讯会议"/><br/><sub>腾讯会议</sub></td>
-    <td align="center" width="128"><img src="screenshots/platforms/feishu.svg" width="28" height="28" alt="飞书"/><br/><sub>飞书</sub></td>
-    <td align="center" width="128"><img src="screenshots/platforms/dingtalk.svg" width="28" height="28" alt="钉钉"/><br/><sub>钉钉</sub></td>
+    <td align="center" width="128"><img src="screenshots/platforms/zoom.svg" width="28" height="28" alt="Zoom"/><br/><small>Zoom</small></td>
+    <td align="center" width="128"><img src="screenshots/platforms/teams.svg" width="28" height="28" alt="Microsoft Teams"/><br/><small>Microsoft&nbsp;Teams</small></td>
+    <td align="center" width="128"><img src="screenshots/platforms/meet.svg" width="28" height="28" alt="Google Meet"/><br/><small>Google&nbsp;Meet</small></td>
+    <td align="center" width="128"><img src="screenshots/platforms/slack.svg" width="28" height="28" alt="Slack Huddles"/><br/><small>Slack&nbsp;Huddles</small></td>
+    <td align="center" width="128"><img src="screenshots/platforms/tencent.svg" width="28" height="28" alt="腾讯会议"/><br/><small>腾讯会议</small></td>
+    <td align="center" width="128"><img src="screenshots/platforms/feishu.svg" width="28" height="28" alt="飞书"/><br/><small>飞书</small></td>
+    <td align="center" width="128"><img src="screenshots/platforms/dingtalk.svg" width="28" height="28" alt="钉钉"/><br/><small>钉钉</small></td>
   </tr>
 </table>
 
@@ -83,4 +83,4 @@
 
 ---
 
-MeetKeep 写给会议太多、或想转写录音却不想上传音频的人。如果它每周能帮你省下几个小时，买一份许可证就是对持续开发最好的支持 ❤️
+不想一边开会一边手忙脚乱记笔记，也不想把会议和录音上传到云端？[免费试用 MeetKeep 7 天](https://meetkeep.app/zh/)，免注册不绑卡——用着顺手再一次买断，没有订阅费。

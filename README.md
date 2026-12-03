@@ -41,13 +41,13 @@
 
 <table>
   <tr>
-    <td align="center" width="128"><img src="screenshots/platforms/zoom.svg" width="28" height="28" alt="Zoom"/><br/><sub>Zoom</sub></td>
-    <td align="center" width="128"><img src="screenshots/platforms/teams.svg" width="28" height="28" alt="Microsoft Teams"/><br/><sub>Microsoft&nbsp;Teams</sub></td>
-    <td align="center" width="128"><img src="screenshots/platforms/meet.svg" width="28" height="28" alt="Google Meet"/><br/><sub>Google&nbsp;Meet</sub></td>
-    <td align="center" width="128"><img src="screenshots/platforms/slack.svg" width="28" height="28" alt="Slack Huddles"/><br/><sub>Slack&nbsp;Huddles</sub></td>
-    <td align="center" width="128"><img src="screenshots/platforms/tencent.svg" width="28" height="28" alt="Tencent Meeting"/><br/><sub>Tencent&nbsp;Meeting</sub></td>
-    <td align="center" width="128"><img src="screenshots/platforms/feishu.svg" width="28" height="28" alt="Lark"/><br/><sub>Lark</sub></td>
-    <td align="center" width="128"><img src="screenshots/platforms/dingtalk.svg" width="28" height="28" alt="DingTalk"/><br/><sub>DingTalk</sub></td>
+    <td align="center" width="128"><img src="screenshots/platforms/zoom.svg" width="28" height="28" alt="Zoom"/><br/><small>Zoom</small></td>
+    <td align="center" width="128"><img src="screenshots/platforms/teams.svg" width="28" height="28" alt="Microsoft Teams"/><br/><small>Microsoft&nbsp;Teams</small></td>
+    <td align="center" width="128"><img src="screenshots/platforms/meet.svg" width="28" height="28" alt="Google Meet"/><br/><small>Google&nbsp;Meet</small></td>
+    <td align="center" width="128"><img src="screenshots/platforms/slack.svg" width="28" height="28" alt="Slack Huddles"/><br/><small>Slack&nbsp;Huddles</small></td>
+    <td align="center" width="128"><img src="screenshots/platforms/tencent.svg" width="28" height="28" alt="Tencent Meeting"/><br/><small>Tencent&nbsp;Meeting</small></td>
+    <td align="center" width="128"><img src="screenshots/platforms/feishu.svg" width="28" height="28" alt="Lark"/><br/><small>Lark</small></td>
+    <td align="center" width="128"><img src="screenshots/platforms/dingtalk.svg" width="28" height="28" alt="DingTalk"/><br/><small>DingTalk</small></td>
   </tr>
 </table>
 
@@ -83,4 +83,4 @@ When reporting a bug, it helps to include:
 
 ---
 
-MeetKeep is built for people with too many meetings, or anyone who wants to transcribe recordings without uploading them. If it saves you a few hours a week, buying a license is the best way to support ongoing development ❤️
+Want reliable meeting notes and transcripts without uploading your audio to the cloud? [Try MeetKeep free for 7 days](https://meetkeep.app) — no account, no card. Buy once if it earns a spot on your Mac.
