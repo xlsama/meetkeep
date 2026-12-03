@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>When the meeting's over, you're done.</strong><br/>
-  A local AI meeting notetaker for Apple Silicon Macs. It records, transcribes, separates speakers, and writes notes on-device — your audio never leaves your Mac.
+  A local AI meeting notetaker for Apple Silicon Macs. It records, transcribes, separates speakers, and turns calls into structured notes — while your audio never leaves your Mac.
 </p>
 
 <p align="center">
@@ -27,13 +27,13 @@
 
 ## Features
 
-* **Hands-free recording** — Automatically detects calls when you join, then stops and starts transcribing about 10 seconds after the last person leaves. No bot joins your meeting.
-* **On-device transcription** — Runs offline on Apple Silicon, supporting Chinese, English, mixed Chinese-English, and 25 European languages, with word-level timestamps synced directly to the audio.
+* **Hands-free recording** — Starts recording as soon as you join a call, wraps up about 10 seconds after everyone leaves, and transcribes automatically. No bot ever joins your meeting.
+* **On-device transcription** — Runs fully offline on Apple Silicon. Supports English, Chinese, mixed English-Chinese, and 25 European languages, with word-level timestamps synced to the audio.
 * **Notes worth reading** — Captures decisions, owners, due dates, and open questions. Click any line to jump to that exact moment in the recording, or share a one-page visual summary in chat or status updates.
-* **Speaker recognition** — Separates speakers automatically, even in mic-only in-person recordings. Enroll a voice once and the name carries over to future meetings.
-* **Flexible capture** — Record from mic only, mic + the meeting app, or mic + system audio. You can also drop in existing audio and video files.
-* **Global voice dictation** — Hold the right `⌘` key in any text field to dictate, reusing names and terms learned from your meetings, with optional AI polish.
-* **Built for AI agents** — Ships with the `meetkeep` CLI and an agent skill with one-click install for Claude Code and Codex, so your agents can query past meetings.
+* **Speaker recognition** — Separates speakers automatically, even for in-person meetings recorded on a single mic. Label someone's voice once, and MeetKeep recognizes them in every future meeting.
+* **Flexible capture** — Record from your mic, your mic + the meeting app, or your mic + system audio — or drop in existing audio and video files.
+* **Dictate anywhere** — Hold the right `⌘` key to dictate in any text field. It picks up names and terms from your meetings, with optional AI polish.
+* **Built for AI agents** — Ships with the `meetkeep` CLI and an agent skill — one-click install for Claude Code and Codex, so your agents can search past meetings.
 * **Search & export** — Full-text search across every meeting. Export to Markdown, TXT, or audio.
 * **Native macOS** — Written in Swift and AppKit for Apple Silicon.
 
@@ -55,20 +55,20 @@ Auto-detected when you join. Any other app, browser call, or in-person meeting w
 
 ## Privacy
 
-Recording, transcription, and speaker recognition run entirely on your Mac. Audio is never uploaded, and no bot joins your calls. MeetKeep only touches the network in five cases:
+Recording, transcription, and speaker recognition run entirely on your Mac. Audio is never uploaded, and no bot ever joins your calls. MeetKeep only connects to the internet for five things:
 
 1. **Licensing** — Activation, renewal, and deactivation
 2. **Updates** — Checking for new versions
-3. **Speech models** — One-time download from HuggingFace or a mirror
-4. **Anonymous usage statistics** — Feature counts and success/failure rates only, never audio, transcripts, or file names; can be turned off anytime in *Settings › Privacy & Data*
-5. **Your AI provider** — Optional; sends only text to the provider you configure, with your approval
+3. **Speech models** — One-time download from Hugging Face or a mirror
+4. **Anonymous usage statistics** — Feature counts and success/failure rates only, never audio, transcripts, or file names; turn it off anytime in *Settings › Privacy & Data*
+5. **Your AI provider** — Optional; only sends text to the provider you choose, and only after you approve
 
 Read the [full privacy policy](https://meetkeep.app/privacy/).
 
 ## Download & Pricing
 
 * **[Download for Mac](https://meetkeep.app)** — Requires macOS 15+ and Apple Silicon.
-* **7-day free trial** with no account or card required, then **$59 one-time** for 2 Macs with free lifetime updates and no subscription.
+* **7-day free trial** with no account or card required, then **$59 one-time** — good for 2 Macs, lifetime free updates, no subscription.
 
 ## Issues & Feedback
 
