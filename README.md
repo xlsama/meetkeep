@@ -28,18 +28,30 @@
 ## Features
 
 * **Hands-free recording** — Automatically detects calls when you join, then stops and starts transcribing about 10 seconds after the last person leaves. No bot joins your meeting.
-* **On-device transcription** — Runs locally on Apple Silicon with Qwen3-ASR for Chinese and mixed Chinese-English, and Parakeet for English and 25 European languages. Word-level timestamps are derived directly from the audio.
+* **On-device transcription** — Runs offline on Apple Silicon, supporting Chinese, English, mixed Chinese-English, and 25 European languages, with word-level timestamps synced directly to the audio.
 * **Notes worth reading** — Captures decisions, owners, due dates, and open questions. Click any line to jump to that exact moment in the recording, or share a one-page visual summary in chat or status updates.
 * **Speaker recognition** — Separates speakers automatically, even in mic-only in-person recordings. Enroll a voice once and the name carries over to future meetings.
 * **Flexible capture** — Record from mic only, mic + the meeting app, or mic + system audio. You can also drop in existing audio and video files.
 * **Global voice dictation** — Hold the right `⌘` key in any text field to dictate, reusing names and terms learned from your meetings, with optional AI polish.
-* **Built for AI agents** — Ships with the `meetkeep` CLI and an agent skill (one-click install for Claude Code and Codex), giving your agents read-only, text-only access to query past meetings.
-* **Search & export** — Full-text search across every meeting. Export to Markdown, TXT, or mixed audio (`m4a`).
+* **Built for AI agents** — Ships with the `meetkeep` CLI and an agent skill with one-click install for Claude Code and Codex, so your agents can query past meetings.
+* **Search & export** — Full-text search across every meeting. Export to Markdown, TXT, or audio.
 * **Native macOS** — Written in Swift and AppKit for Apple Silicon.
 
 ## Works with
 
-Auto-detects **Zoom**, **Microsoft Teams**, **Google Meet**, **Slack Huddles**, **Tencent Meeting**, **Lark**, and **DingTalk**. Records any other app, browser call, or in-person meeting via system audio and mic.
+<table>
+  <tr>
+    <td align="center" width="128"><img src="screenshots/platforms/zoom.svg" width="28" height="28" alt="Zoom"/><br/><sub>Zoom</sub></td>
+    <td align="center" width="128"><img src="screenshots/platforms/teams.svg" width="28" height="28" alt="Microsoft Teams"/><br/><sub>Microsoft Teams</sub></td>
+    <td align="center" width="128"><img src="screenshots/platforms/meet.svg" width="28" height="28" alt="Google Meet"/><br/><sub>Google Meet</sub></td>
+    <td align="center" width="128"><img src="screenshots/platforms/slack.svg" width="28" height="28" alt="Slack Huddles"/><br/><sub>Slack Huddles</sub></td>
+    <td align="center" width="128"><img src="screenshots/platforms/tencent.svg" width="28" height="28" alt="Tencent Meeting"/><br/><sub>Tencent Meeting</sub></td>
+    <td align="center" width="128"><img src="screenshots/platforms/feishu.svg" width="28" height="28" alt="Lark"/><br/><sub>Lark</sub></td>
+    <td align="center" width="128"><img src="screenshots/platforms/dingtalk.svg" width="28" height="28" alt="DingTalk"/><br/><sub>DingTalk</sub></td>
+  </tr>
+</table>
+
+Auto-detected when you join. Any other app, browser call, or in-person meeting works too via system audio and mic.
 
 ## Privacy
 
@@ -48,27 +60,27 @@ Recording, transcription, and speaker recognition run entirely on your Mac. Audi
 1. **Licensing** — Activation, renewal, and deactivation
 2. **Updates** — Checking for new versions
 3. **Speech models** — One-time download from HuggingFace or a mirror
-4. **Anonymous usage statistics** — Feature counts and success/failure rates only (never audio, transcripts, or file names); can be turned off anytime in *Settings › Privacy & Data*
-5. **Your AI provider (optional)** — Sends only text to the provider you configure, and only with your approval
+4. **Anonymous usage statistics** — Feature counts and success/failure rates only, never audio, transcripts, or file names; can be turned off anytime in *Settings › Privacy & Data*
+5. **Your AI provider** — Optional; sends only text to the provider you configure, with your approval
 
 Read the [full privacy policy](https://meetkeep.app/privacy/).
 
 ## Download & Pricing
 
 * **[Download for Mac](https://meetkeep.app)** — Requires macOS 15+ and Apple Silicon.
-* **7-day free trial** (no account or card required), then **$59 one-time** for 2 Macs with free lifetime updates. No subscription.
+* **7-day free trial** with no account or card required, then **$59 one-time** for 2 Macs with free lifetime updates and no subscription.
 
 ## Issues & Feedback
 
-This public repository is for [bug reports and questions](https://github.com/xlsama/meetkeep/issues). MeetKeep's source code is private.
+This repository is for [bug reports and questions](https://github.com/xlsama/meetkeep/issues).
 
 When reporting a bug, it helps to include:
 
 * MeetKeep version (*Settings › General*) and macOS version
 * What you did, what you expected, and what happened
-* A diagnostics bundle (*Settings › Privacy & Data › Export Diagnostics…* — logs and version info only, never recordings or transcripts)
+* A diagnostics bundle (*Settings › Privacy & Data › Export Diagnostics…*)
 * For transcription or note issues: meeting language and approximate length
 
 ---
 
-MeetKeep is built for people who sit in too many meetings and still want notes they can actually use. If it saves you hours every week, picking up a license keeps it going ❤️
+MeetKeep is built for people with too many meetings, or anyone who wants to transcribe recordings without uploading them. If it saves you a few hours a week, buying a license is the best way to support ongoing development ❤️
