@@ -2,17 +2,17 @@
   <img src="screenshots/logo.png" alt="MeetKeep" width="96" height="96"/>
 </p>
 
+<h1 align="center">MeetKeep</h1>
+
 <p align="center">
-  <strong>MeetKeep</strong><br/>
-  开完会，就真的开完了。
+  <strong>开完会，就真的开完了。</strong><br/>
+  Apple Silicon Mac 上的本地 AI 会议纪要工具。自动录音、本机转写、区分发言人并整理纪要，全程在你的 Mac 上完成，音频从不上传。
 </p>
 
 <p align="center">
-  面向 Apple Silicon Mac 的会议记录助手。它自己录、自己转文字、自己把该记的记下来——全程在你这台机器上完成。音频不上传。
-</p>
-
-<p align="center">
-  <a href="https://meetkeep.app"><strong>meetkeep.app</strong></a>
+  <a href="https://meetkeep.app/zh/"><strong>meetkeep.app</strong></a>
+  ·
+  <a href="https://meetkeep.app/zh/compare/">产品对比</a>
   ·
   <a href="https://meetkeep.app/zh/changelog/">更新日志</a>
   ·
@@ -27,47 +27,48 @@
 
 ## 功能
 
-* 💻 原生 macOS 应用，Swift 编写，专为 Apple Silicon 打造。
-* 🎙️ **自己会开始** — 你一进会就开录；最后一个人离开约十秒后自动结束并开始转写。
-* 🔒 **跑在你的 Mac 上** — 中文 Qwen3-ASR，英文 Parakeet。字级时间戳来自音频本身，中英混说也能保住。
-* 📝 **纪要能用** — 只写结论：定了什么、谁负责、什么时候、还有什么没说清。点任意一行，跳回原话。一页可视化摘要，方便贴进更新或聊天。
-* 👥 **认得是谁在说** — 分开每一位说话人；录入一次声纹，之后会议里名字会跟过来。
-* 🎛️ 三种录音来源：仅麦克风 / 麦克风 + 单个应用 / 麦克风 + 系统音频。也支持导入音视频。
-* 🔍 跨会议全文搜索。导出 Markdown、TXT 或混合 m4a。
-* 🔌 自带 `meetkeep` 命令行和 Skill，一键装给 Claude Code、Codex，让它们直接查你的会议（只读，纯文本）。
-* 🍎 需要 macOS 15+ 与 Apple Silicon。
+* **自动启停，不扰人** — 进会自动开录，最后一人离开约 10 秒后自动停止并开始转写，全程不会有机器人进会。
+* **本机离线转写** — 在 Apple Silicon 上本地运行：中文与中英混说用 Qwen3-ASR，英文及 25 种欧洲语言用 Parakeet。字级时间戳直接对齐音频，中英夹杂同样准确。
+* **能直接用的纪要** — 整理出结论、负责人、截止时间和未决事项。点任意一行就能跳回原声回听，也能生成一页可视化摘要，直接发进群聊或周报。
+* **跨会议认人** — 自动区分每位发言人，面对面单麦录音同样支持；录过一次声纹，之后的会议就能自动标出名字。
+* **按需录制，支持导入** — 可选仅麦克风、麦克风 + 会议应用、麦克风 + 系统音频三种录法，也可以直接导入已有音视频文件。
+* **全局语音听写** — 在任意输入框按住右 `⌘` 说话、松开出字。自动复用会议里积累的人名与专名，可选开启 AI 润色去口语词。
+* **接入 AI Agent** — 内置 `meetkeep` 命令行与 Agent Skill，一键安装给 Claude Code、Codex，让 Agent 直接检索你的历史会议（只读、纯文本）。
+* **检索与导出** — 跨会议全文搜索，支持导出 Markdown、TXT 或合并音频（`m4a`）。
+* **原生 macOS 应用** — 用 Swift 与 AppKit 原生编写，专为 Apple Silicon 优化。
 
-## 适配
+## 支持的会议软件
 
-Zoom · Microsoft Teams · Google Meet · Slack Huddles · 腾讯会议 · 飞书 · 钉钉
-
-转写不联网 · 不用拉机器人进会。
+自动识别 **Zoom**、**Microsoft Teams**、**Google Meet**、**Slack Huddles**、**腾讯会议**、**飞书**、**钉钉**。其他会议软件、浏览器通话或线下面对面讨论，也可以用系统音频加麦克风照常录制和整理。
 
 ## 隐私
 
-转写与说话人识别都在本机完成，音频不会上传。除下面四种情况外，MeetKeep 不会访问网络：
+录音、转写与说话人识别全在本机完成，音频从不上传，也没有机器人进会。除以下五种情况外，MeetKeep 不会发起网络请求：
 
-1. 许可证激活、续期、解绑
-2. 检查更新
-3. 下载语音模型（HuggingFace 或镜像）
-4. 你自己配置的 AI 服务 — 仅文本，且需你确认后才会发送
+1. **许可证管理** — 激活、续期与解绑
+2. **检查更新** — 查询是否有新版本
+3. **下载语音模型** — 首次按需从 HuggingFace 或国内镜像下载
+4. **匿名使用统计** — 只记录功能使用与成功/失败次数（不含录音、转写或文件名），可在「设置 › 隐私与数据」随时关闭
+5. **你自己配置的 AI 服务（可选）** — 只发送文字内容，且经你确认后才会发出
 
-没有云端转写，没有 bot 进会。
+查看[完整隐私政策](https://meetkeep.app/zh/privacy/)。
 
-## 下载
+## 下载与定价
 
-* [下载 Mac 版](https://meetkeep.app)
+* **[下载 Mac 版](https://meetkeep.app/zh/)** — 需要 macOS 15+ 与 Apple Silicon。
+* **7 天免费试用**（免注册、不绑卡），之后 **$59 一次买断**，可用于 2 台 Mac，终身免费更新，无订阅费。
 
-## 反馈
+## 问题反馈
 
-本公开仓库用于 [Issues 与提问](https://github.com/xlsama/meetkeep/issues)。源码在别处。
+这个公开仓库用于 [Bug 反馈与提问](https://github.com/xlsama/meetkeep/issues)，MeetKeep 源码不公开。
 
-报 bug 时尽量写上：
+提 Bug 时，附带以下信息能更快定位问题：
 
 * MeetKeep 版本（设置 › 通用）与 macOS 版本
-* 你做了什么、期望怎样、实际怎样
-* 若与转写或纪要有关：语言、会议大概多长
+* 复现步骤、预期结果与实际表现
+* 诊断包（设置 › 隐私与数据 › 导出诊断包…，只含日志与版本信息，不含录音与内容）
+* 涉及转写或纪要时，请说明会议语言与大致时长
 
 ---
 
-MeetKeep 写给那些会太多、却还想纪要真正好用的人。若它每周能省你几小时，一份许可证就是在支持继续做下去 ❤️
+MeetKeep 写给会太多、但还是想要一份靠谱纪要的人。如果它每周能帮你省下几个小时，买一份许可证就是对持续开发最好的支持 ❤️
