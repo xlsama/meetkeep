@@ -1,0 +1,780 @@
+{
+  "updated": "2026-12-18",
+  "hardware": "Apple M1 Max, 32 GB",
+  "reference": "Whisper large-v3",
+  "versions": {
+    "meetkeep": {
+      "version": "0.18.0",
+      "build": "36"
+    },
+    "macos": "27.3",
+    "whisper": {
+      "model": "large-v3",
+      "url": "https://huggingface.co/openai/whisper-large-v3",
+      "weights": "mlx-community/whisper-large-v3-mlx",
+      "weightsUrl": "https://huggingface.co/mlx-community/whisper-large-v3-mlx",
+      "precision": "float16",
+      "runtime": "mlx-whisper 0.4.3",
+      "runtimeUrl": "https://github.com/ml-explore/mlx-examples/tree/main/whisper"
+    }
+  },
+  "sources": [
+    {
+      "id": "alimeeting",
+      "name": "AliMeeting",
+      "title": "Mandarin Multi-channel Meeting Speech Corpus (M2MeT)",
+      "publisher": "Alibaba Group",
+      "url": "https://www.openslr.org/119/",
+      "paper": "https://arxiv.org/abs/2110.07393",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "used": {
+        "en": "Test set, headset mics: all 3,969 sentences left after filtering. Test set, room mic: 20 meetings for telling speakers apart. Eval set: one 30-minute meeting (R8008_M8013).",
+        "zh": "Test 集头戴麦克风：过滤后的全部 3,969 句；Test 集远场：20 场会议，用于区分说话人；Eval 集：1 场 30 分钟会议（R8008_M8013）。"
+      },
+      "number": 1
+    },
+    {
+      "id": "aishell-4",
+      "name": "AISHELL-4",
+      "title": "Mandarin Multi-channel Meeting Speech Corpus",
+      "publisher": "Beijing Shell Shell Technology",
+      "url": "https://www.openslr.org/111/",
+      "paper": "https://arxiv.org/abs/2104.03603",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "used": {
+        "en": "Test set, channel 1 of the room array: 2,000 sampled sentences, and all 20 meetings for telling speakers apart.",
+        "zh": "Test 集会议室阵列第 1 通道：抽样 2,000 句；全部 20 场会议用于区分说话人。"
+      },
+      "number": 2
+    },
+    {
+      "id": "ami",
+      "name": "AMI",
+      "title": "AMI Meeting Corpus",
+      "publisher": "AMI Consortium, University of Edinburgh",
+      "url": "https://groups.inf.ed.ac.uk/ami/corpus/",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "used": {
+        "en": "Test set: the same 2,000 sampled sentences on headset mics (IHM) and on one room mic (SDM). One 30-minute meeting (IS1009c), and 5 full meetings for telling speakers apart.",
+        "zh": "Test 集：同样的 2,000 句抽样，分别用头戴麦克风（IHM）和会议室单个麦克风（SDM）的录音；1 场 30 分钟会议（IS1009c）；5 场完整会议用于区分说话人。"
+      },
+      "number": 3
+    },
+    {
+      "id": "ascend",
+      "name": "ASCEND",
+      "title": "A Spontaneous Chinese-English Dataset",
+      "publisher": "CAiRE, HKUST",
+      "url": "https://huggingface.co/datasets/CAiRE/ASCEND",
+      "paper": "https://arxiv.org/abs/2112.06223",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "used": {
+        "en": "3,000 sentences sampled across the whole dataset: 1,800 mixed, 600 Chinese-only, 600 English-only.",
+        "zh": "从整个数据集抽样 3,000 句：中英混说 1,800 句，纯中文 600 句，纯英文 600 句。"
+      },
+      "number": 4
+    },
+    {
+      "id": "edacc",
+      "name": "EdAcc",
+      "title": "Edinburgh International Accents of English Corpus",
+      "publisher": "University of Edinburgh",
+      "url": "https://groups.inf.ed.ac.uk/edacc/",
+      "paper": "https://arxiv.org/abs/2303.18110",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "used": {
+        "en": "Test set: 291 sampled sentences from Zoom calls.",
+        "zh": "Test 集：Zoom 通话里抽样的 291 句。"
+      },
+      "number": 5
+    },
+    {
+      "id": "aishell-1",
+      "name": "AISHELL-1",
+      "title": "Open-Source Mandarin Speech Corpus",
+      "publisher": "Beijing Shell Shell Technology",
+      "url": "https://www.openslr.org/33/",
+      "paper": "https://arxiv.org/abs/1709.05522",
+      "license": "Apache 2.0",
+      "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+      "used": {
+        "en": "The complete test set, 7,176 sentences.",
+        "zh": "完整 Test 集，7,176 句。"
+      },
+      "number": 6
+    },
+    {
+      "id": "fleurs",
+      "name": "FLEURS",
+      "title": "Few-shot Learning Evaluation of Universal Representations of Speech",
+      "publisher": "Google",
+      "url": "https://huggingface.co/datasets/google/fleurs",
+      "paper": "https://arxiv.org/abs/2205.12446",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "used": {
+        "en": "The complete Chinese (945) and English (647) test sets, plus 2,942 sentences in 10 other languages, one recording per sentence.",
+        "zh": "完整的中文（945 句）和英文（647 句）Test 集，另加 10 种语言共 2,942 句，每个句子取一遍录音。"
+      },
+      "number": 7
+    },
+    {
+      "id": "librispeech",
+      "name": "LibriSpeech",
+      "title": "LibriSpeech ASR corpus",
+      "publisher": "Vassil Panayotov, Daniel Povey et al.",
+      "url": "https://www.openslr.org/12/",
+      "paper": "https://www.danielpovey.com/files/2015_icassp_librispeech.pdf",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "used": {
+        "en": "The complete test-clean (2,620) and test-other (2,939) sets.",
+        "zh": "完整的 test-clean（2,620 句）和 test-other（2,939 句）。"
+      },
+      "number": 8
+    },
+    {
+      "id": "cn-celeb",
+      "name": "CN-Celeb",
+      "title": "Chinese Speaker Recognition Corpus",
+      "publisher": "CSLT, Tsinghua University",
+      "url": "https://www.openslr.org/82/",
+      "paper": "https://arxiv.org/abs/1911.01799",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "used": {
+        "en": "3,484,292 pairs of single sentences.",
+        "zh": "3,484,292 次单句两两比对。"
+      },
+      "number": 9
+    },
+    {
+      "id": "voxceleb1",
+      "name": "VoxCeleb1",
+      "title": "Large-scale speaker identification dataset",
+      "publisher": "VGG, University of Oxford",
+      "url": "https://www.robots.ox.ac.uk/~vgg/data/voxceleb/vox1.html",
+      "paper": "https://arxiv.org/abs/1706.08612",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseNote": {
+        "en": "metadata",
+        "zh": "元数据"
+      },
+      "used": {
+        "en": "Test set: 172,640 pairs of single sentences.",
+        "zh": "Test 集：172,640 次单句两两比对。"
+      },
+      "number": 10
+    },
+    {
+      "id": "voicecodebench",
+      "name": "VoiceCodeBench",
+      "title": "Evaluating Exact Structured-Token Recovery in ASR",
+      "publisher": "BeSimple AI",
+      "url": "https://huggingface.co/datasets/besimple-ai/voice-code-bench",
+      "paper": "https://arxiv.org/abs/2608.28916",
+      "license": "VoiceCodeBench License",
+      "licenseUrl": "https://huggingface.co/datasets/besimple-ai/voice-code-bench/blob/main/LICENSE",
+      "used": {
+        "en": "All 300 recordings, 1,482 names, links, commands, and numbers.",
+        "zh": "全部 300 段录音，1,482 处人名、网址、命令和数字。"
+      },
+      "number": 11
+    },
+    {
+      "id": "aasr-bench",
+      "name": "AASR-Bench",
+      "title": "Bilingual benchmark for spoken-language cleanup",
+      "publisher": "Andrew0425 (Hugging Face)",
+      "url": "https://huggingface.co/datasets/Andrew0425/AASR-Bench",
+      "license": null,
+      "licenseNote": {
+        "en": "no license stated by the publisher",
+        "zh": "发布方没有注明许可"
+      },
+      "used": {
+        "en": "All 917 clips: 510 Chinese, 407 English.",
+        "zh": "全部 917 条：中文 510 条，英文 407 条。"
+      },
+      "number": 12
+    }
+  ],
+  "transcription": [
+    {
+      "id": "zh-meeting-near",
+      "group": "meeting",
+      "lang": "zh",
+      "label": {
+        "en": "Chinese meeting, own mic",
+        "zh": "中文会议 · 各自的麦克风"
+      },
+      "metric": "CER",
+      "meetkeep": 3.41,
+      "whisper": 13.87,
+      "samples": 3969,
+      "speed": 29,
+      "dataset": "AliMeeting Test",
+      "source": "alimeeting",
+      "url": "https://www.openslr.org/119/"
+    },
+    {
+      "id": "zh-meeting-far",
+      "group": "meeting",
+      "lang": "zh",
+      "label": {
+        "en": "Chinese meeting, room mic",
+        "zh": "中文会议 · 会议室远场"
+      },
+      "metric": "CER",
+      "meetkeep": 9.25,
+      "whisper": 31.52,
+      "samples": 2000,
+      "speed": 32,
+      "dataset": "AISHELL-4 Test",
+      "source": "aishell-4",
+      "url": "https://www.openslr.org/111/"
+    },
+    {
+      "id": "en-meeting-near",
+      "group": "meeting",
+      "lang": "en",
+      "label": {
+        "en": "English meeting, own mic",
+        "zh": "英文会议 · 各自的麦克风"
+      },
+      "metric": "WER",
+      "meetkeep": 7.03,
+      "whisper": 13.79,
+      "samples": 2000,
+      "speed": 33,
+      "dataset": "AMI Test (IHM)",
+      "source": "ami",
+      "url": "https://groups.inf.ed.ac.uk/ami/corpus/"
+    },
+    {
+      "id": "en-meeting-far",
+      "group": "meeting",
+      "lang": "en",
+      "label": {
+        "en": "English meeting, room mic",
+        "zh": "英文会议 · 会议室远场"
+      },
+      "metric": "WER",
+      "meetkeep": 18.48,
+      "whisper": 27.47,
+      "samples": 2000,
+      "speed": 34,
+      "dataset": "AMI Test (SDM)",
+      "source": "ami",
+      "url": "https://groups.inf.ed.ac.uk/ami/corpus/"
+    },
+    {
+      "id": "zh-en-mixed",
+      "group": "mixed",
+      "lang": "zh-en",
+      "label": {
+        "en": "Mixed Chinese and English",
+        "zh": "中英混说"
+      },
+      "metric": "MER",
+      "meetkeep": 10.97,
+      "whisper": 23.49,
+      "samples": 3000,
+      "speed": 32,
+      "dataset": "ASCEND",
+      "source": "ascend",
+      "url": "https://huggingface.co/datasets/CAiRE/ASCEND",
+      "breakdown": {
+        "mixed": 12.01,
+        "zh": 4.81,
+        "en": 15.16
+      }
+    },
+    {
+      "id": "en-call",
+      "group": "call",
+      "lang": "en",
+      "label": {
+        "en": "Zoom calls, 40+ English accents",
+        "zh": "Zoom 通话 · 40 多种英文口音"
+      },
+      "metric": "WER",
+      "meetkeep": 13.58,
+      "whisper": 20.48,
+      "samples": 291,
+      "speed": 37,
+      "dataset": "EdAcc Test",
+      "source": "edacc",
+      "url": "https://groups.inf.ed.ac.uk/edacc/"
+    },
+    {
+      "id": "zh-read-aishell1",
+      "group": "read",
+      "lang": "zh",
+      "label": {
+        "en": "Chinese, read aloud",
+        "zh": "中文朗读"
+      },
+      "metric": "CER",
+      "meetkeep": 1.53,
+      "whisper": 6.17,
+      "samples": 7176,
+      "speed": 34,
+      "dataset": "AISHELL-1 Test",
+      "source": "aishell-1",
+      "url": "https://www.openslr.org/33/"
+    },
+    {
+      "id": "zh-read-fleurs",
+      "group": "read",
+      "lang": "zh",
+      "label": {
+        "en": "Chinese, names and numbers",
+        "zh": "中文朗读 · 人名数字多"
+      },
+      "metric": "CER",
+      "meetkeep": 3.18,
+      "whisper": 4.32,
+      "samples": 945,
+      "speed": 37,
+      "dataset": "FLEURS zh Test",
+      "source": "fleurs",
+      "url": "https://huggingface.co/datasets/google/fleurs"
+    },
+    {
+      "id": "en-read-librispeech-clean",
+      "group": "read",
+      "lang": "en",
+      "label": {
+        "en": "English audiobooks, clean",
+        "zh": "英文有声书 · 清晰"
+      },
+      "metric": "WER",
+      "meetkeep": 1.38,
+      "whisper": 2.19,
+      "samples": 2620,
+      "speed": 43,
+      "dataset": "LibriSpeech test-clean",
+      "source": "librispeech",
+      "url": "https://www.openslr.org/12/"
+    },
+    {
+      "id": "en-read-librispeech-other",
+      "group": "read",
+      "lang": "en",
+      "label": {
+        "en": "English audiobooks, harder",
+        "zh": "英文有声书 · 较难"
+      },
+      "metric": "WER",
+      "meetkeep": 2.55,
+      "whisper": 4.04,
+      "samples": 2939,
+      "speed": 39,
+      "dataset": "LibriSpeech test-other",
+      "source": "librispeech",
+      "url": "https://www.openslr.org/12/"
+    },
+    {
+      "id": "en-read-fleurs",
+      "group": "read",
+      "lang": "en",
+      "label": {
+        "en": "English, names and numbers",
+        "zh": "英文朗读 · 人名数字多"
+      },
+      "metric": "WER",
+      "meetkeep": 4.28,
+      "whisper": 5.9,
+      "samples": 647,
+      "speed": 50,
+      "dataset": "FLEURS en Test",
+      "source": "fleurs",
+      "url": "https://huggingface.co/datasets/google/fleurs"
+    },
+    {
+      "id": "zh-long",
+      "group": "long",
+      "lang": "zh",
+      "label": {
+        "en": "30-minute Chinese meeting, one room mic",
+        "zh": "30 分钟中文会议 · 会议室单麦"
+      },
+      "metric": "CER",
+      "meetkeep": 20.49,
+      "whisper": 45.66,
+      "samples": 1,
+      "speed": 24,
+      "dataset": "AliMeeting Eval",
+      "source": "alimeeting",
+      "url": "https://www.openslr.org/119/"
+    },
+    {
+      "id": "en-long",
+      "group": "long",
+      "lang": "en",
+      "label": {
+        "en": "30-minute English meeting, full mix",
+        "zh": "30 分钟英文会议 · 整场混音"
+      },
+      "metric": "WER",
+      "meetkeep": 10.54,
+      "whisper": 15.73,
+      "samples": 1,
+      "speed": 62,
+      "dataset": "AMI",
+      "source": "ami",
+      "url": "https://groups.inf.ed.ac.uk/ami/corpus/"
+    },
+    {
+      "id": "ja-read",
+      "group": "languages",
+      "lang": "ja",
+      "label": {
+        "en": "Japanese",
+        "zh": "日语"
+      },
+      "metric": "CER",
+      "meetkeep": 3.09,
+      "whisper": 4.77,
+      "samples": 321,
+      "speed": 52,
+      "dataset": "FLEURS ja Test",
+      "source": "fleurs",
+      "url": "https://huggingface.co/datasets/google/fleurs"
+    },
+    {
+      "id": "ko-read",
+      "group": "languages",
+      "lang": "ko",
+      "label": {
+        "en": "Korean",
+        "zh": "韩语"
+      },
+      "metric": "CER",
+      "meetkeep": 2.1,
+      "whisper": 3.18,
+      "samples": 270,
+      "speed": 53,
+      "dataset": "FLEURS ko Test",
+      "source": "fleurs",
+      "url": "https://huggingface.co/datasets/google/fleurs"
+    },
+    {
+      "id": "de-read",
+      "group": "languages",
+      "lang": "de",
+      "label": {
+        "en": "German",
+        "zh": "德语"
+      },
+      "metric": "WER",
+      "meetkeep": 4.62,
+      "whisper": 5.74,
+      "samples": 300,
+      "speed": 46,
+      "dataset": "FLEURS de Test",
+      "source": "fleurs",
+      "url": "https://huggingface.co/datasets/google/fleurs"
+    },
+    {
+      "id": "fr-read",
+      "group": "languages",
+      "lang": "fr",
+      "label": {
+        "en": "French",
+        "zh": "法语"
+      },
+      "metric": "WER",
+      "meetkeep": 5.12,
+      "whisper": 7.7,
+      "samples": 300,
+      "speed": 46,
+      "dataset": "FLEURS fr Test",
+      "source": "fleurs",
+      "url": "https://huggingface.co/datasets/google/fleurs"
+    },
+    {
+      "id": "es-read",
+      "group": "languages",
+      "lang": "es",
+      "label": {
+        "en": "Spanish",
+        "zh": "西班牙语"
+      },
+      "metric": "WER",
+      "meetkeep": 2.97,
+      "whisper": 4.17,
+      "samples": 300,
+      "speed": 49,
+      "dataset": "FLEURS es Test",
+      "source": "fleurs",
+      "url": "https://huggingface.co/datasets/google/fleurs"
+    },
+    {
+      "id": "it-read",
+      "group": "languages",
+      "lang": "it",
+      "label": {
+        "en": "Italian",
+        "zh": "意大利语"
+      },
+      "metric": "WER",
+      "meetkeep": 3.06,
+      "whisper": 4.54,
+      "samples": 300,
+      "speed": 55,
+      "dataset": "FLEURS it Test",
+      "source": "fleurs",
+      "url": "https://huggingface.co/datasets/google/fleurs"
+    },
+    {
+      "id": "pt-read",
+      "group": "languages",
+      "lang": "pt",
+      "label": {
+        "en": "Portuguese",
+        "zh": "葡萄牙语"
+      },
+      "metric": "WER",
+      "meetkeep": 4.23,
+      "whisper": 6.06,
+      "samples": 300,
+      "speed": 50,
+      "dataset": "FLEURS pt Test",
+      "source": "fleurs",
+      "url": "https://huggingface.co/datasets/google/fleurs"
+    },
+    {
+      "id": "nl-read",
+      "group": "languages",
+      "lang": "nl",
+      "label": {
+        "en": "Dutch",
+        "zh": "荷兰语"
+      },
+      "metric": "WER",
+      "meetkeep": 4.8,
+      "whisper": 7.54,
+      "samples": 251,
+      "speed": 45,
+      "dataset": "FLEURS nl Test",
+      "source": "fleurs",
+      "url": "https://huggingface.co/datasets/google/fleurs"
+    },
+    {
+      "id": "pl-read",
+      "group": "languages",
+      "lang": "pl",
+      "label": {
+        "en": "Polish",
+        "zh": "波兰语"
+      },
+      "metric": "WER",
+      "meetkeep": 4.05,
+      "whisper": 6.63,
+      "samples": 300,
+      "speed": 40,
+      "dataset": "FLEURS pl Test",
+      "source": "fleurs",
+      "url": "https://huggingface.co/datasets/google/fleurs"
+    },
+    {
+      "id": "vi-read",
+      "group": "languages",
+      "lang": "vi",
+      "label": {
+        "en": "Vietnamese",
+        "zh": "越南语"
+      },
+      "metric": "WER",
+      "meetkeep": 4.9,
+      "whisper": 9.9,
+      "samples": 300,
+      "speed": 46,
+      "dataset": "FLEURS vi Test",
+      "source": "fleurs",
+      "url": "https://huggingface.co/datasets/google/fleurs"
+    }
+  ],
+  "speakers": {
+    "metric": {
+      "en": "Sentences credited to the right person",
+      "zh": "句子归对人的比例"
+    },
+    "total": {
+      "correct": 16480,
+      "sentences": 16720,
+      "percent": 98.56,
+      "meetings": 45,
+      "headcountCorrect": 45
+    },
+    "rows": [
+      {
+        "id": "speakers-zh-near",
+        "lang": "zh",
+        "label": {
+          "en": "Chinese, 20 meetings",
+          "zh": "中文 · 20 场"
+        },
+        "percent": 99.65,
+        "der": 18.4,
+        "meetings": 20,
+        "dataset": "AliMeeting Test (far)",
+        "source": "alimeeting",
+        "url": "https://www.openslr.org/119/"
+      },
+      {
+        "id": "speakers-en",
+        "lang": "en",
+        "label": {
+          "en": "English, 5 full meetings",
+          "zh": "英文 · 5 场完整会议"
+        },
+        "percent": 98.16,
+        "der": 29.36,
+        "meetings": 5,
+        "dataset": "AMI Test",
+        "source": "ami",
+        "url": "https://groups.inf.ed.ac.uk/ami/corpus/"
+      },
+      {
+        "id": "speakers-zh-far",
+        "lang": "zh",
+        "label": {
+          "en": "Chinese conference room, 20 meetings",
+          "zh": "中文会议室 · 20 场"
+        },
+        "percent": 97.56,
+        "der": 11.14,
+        "meetings": 20,
+        "dataset": "AISHELL-4 Test",
+        "source": "aishell-4",
+        "url": "https://www.openslr.org/111/"
+      }
+    ]
+  },
+  "voiceprint": [
+    {
+      "id": "voice-zh",
+      "lang": "zh",
+      "label": {
+        "en": "Chinese speakers",
+        "zh": "中文说话人"
+      },
+      "dataset": "CN-Celeb",
+      "source": "cn-celeb",
+      "url": "https://www.openslr.org/82/",
+      "trials": 3484292,
+      "eer": 3.97,
+      "wrongName": 0.0309,
+      "unnamed": 21.62
+    },
+    {
+      "id": "voice-en",
+      "lang": "en",
+      "label": {
+        "en": "English speakers",
+        "zh": "英文说话人"
+      },
+      "dataset": "VoxCeleb1",
+      "source": "voxceleb1",
+      "url": "https://www.robots.ox.ac.uk/~vgg/data/voxceleb/vox1.html",
+      "trials": 172640,
+      "eer": 0.14,
+      "wrongName": 0.0012,
+      "unnamed": 3.13
+    }
+  ],
+  "dictation": {
+    "entities": {
+      "metric": {
+        "en": "Names, links, commands and numbers written correctly",
+        "zh": "人名、网址、命令、数字写对的比例"
+      },
+      "dataset": "VoiceCodeBench",
+      "source": "voicecodebench",
+      "url": "https://huggingface.co/datasets/besimple-ai/voice-code-bench",
+      "samples": 300,
+      "entities": 1482,
+      "published": 23,
+      "rows": [
+        {
+          "name": "OpenAI GPT Live Transcribe",
+          "percent": 91.8,
+          "runs": "cloud"
+        },
+        {
+          "name": "ElevenLabs Scribe v2",
+          "percent": 91.6,
+          "runs": "cloud"
+        },
+        {
+          "name": "Deepgram Nova-3",
+          "percent": 90.9,
+          "runs": "cloud"
+        },
+        {
+          "name": "Cartesia Ink 2",
+          "percent": 90.1,
+          "runs": "cloud"
+        },
+        {
+          "name": "MeetKeep",
+          "percent": 89.6,
+          "runs": "local"
+        },
+        {
+          "name": "Google Chirp 3",
+          "percent": 88.8,
+          "runs": "cloud"
+        },
+        {
+          "name": "Whisper large-v3",
+          "percent": 87.6,
+          "runs": "open"
+        },
+        {
+          "name": "Meta Muse Voice Transcribe 1.0",
+          "percent": 87.6,
+          "runs": "cloud"
+        },
+        {
+          "name": "Mistral Voxtral Mini Transcribe 2",
+          "percent": 86.9,
+          "runs": "cloud"
+        },
+        {
+          "name": "AssemblyAI Universal-3.5 Pro",
+          "percent": 86.5,
+          "runs": "cloud"
+        }
+      ],
+      "rank": 5
+    },
+    "polish": {
+      "metric": {
+        "en": "Share of clean-up rules met",
+        "zh": "口语整理要求的达成率"
+      },
+      "dataset": "AASR-Bench",
+      "source": "aasr-bench",
+      "url": "https://huggingface.co/datasets/Andrew0425/AASR-Bench",
+      "samples": 917,
+      "zh": 510,
+      "en": 407,
+      "before": 45.9,
+      "after": 84
+    },
+    "waitMs": {
+      "p50": 717,
+      "p90": 1054
+    }
+  }
+}
