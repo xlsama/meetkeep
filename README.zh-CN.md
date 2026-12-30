@@ -12,6 +12,10 @@
 <p align="center">
   <a href="https://meetkeep.app/zh/"><strong>meetkeep.app</strong></a>
   ·
+  <a href="https://meetkeep.app/zh/pricing/">定价</a>
+  ·
+  <a href="https://meetkeep.app/zh/use-cases/">用法</a>
+  ·
   <a href="https://meetkeep.app/zh/benchmarks/">准确率评测</a>
   ·
   <a href="https://meetkeep.app/zh/compare/">产品对比</a>
@@ -96,7 +100,7 @@ Whisper large-v3 是我们用同一批音频、同一套打分自己跑的。这
 ## 下载与定价
 
 * **[下载 Mac 版](https://meetkeep.app/zh/)** — 需要 macOS 15+ 与 Apple Silicon。
-* **7 天免费试用**，免注册不绑卡；之后 **$59 一次买断**，可用于 2 台 Mac，终身免费更新，无订阅费。AI 纪要用你自己的 API Key，App 里一键打开服务商的创建页。
+* **7 天免费试用**，免注册不绑卡；之后 **[$59 一次买断](https://meetkeep.app/zh/pricing/)**，可用于 2 台 Mac，终身免费更新，无订阅费。AI 纪要用你自己的 API Key，App 里一键打开服务商的创建页。
 
 ## 问题反馈
 

@@ -12,6 +12,10 @@
 <p align="center">
   <a href="https://meetkeep.app"><strong>meetkeep.app</strong></a>
   ·
+  <a href="https://meetkeep.app/pricing/">Pricing</a>
+  ·
+  <a href="https://meetkeep.app/use-cases/">Use cases</a>
+  ·
   <a href="https://meetkeep.app/benchmarks/">Benchmarks</a>
   ·
   <a href="https://meetkeep.app/compare/">Compare</a>
@@ -96,7 +100,7 @@ Read the [full privacy policy](https://meetkeep.app/privacy/).
 ## Download & Pricing
 
 * **[Download for Mac](https://meetkeep.app)** — Requires macOS 15+ and Apple Silicon.
-* **7-day free trial** with no account or card required, then **$59 one-time** — good for 2 Macs, lifetime free updates, no subscription. AI notes use your own API key, and the app opens the right page to create one.
+* **7-day free trial** with no account or card required, then **[$59 one-time](https://meetkeep.app/pricing/)** — good for 2 Macs, lifetime free updates, no subscription. AI notes use your own API key, and the app opens the right page to create one.
 
 ## Issues & Feedback
 
